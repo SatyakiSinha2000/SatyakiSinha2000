@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Satyaki Sinha
-- 👀 I’m interested in Data Science, Java, Python and Cloud Computing
-- 🌱 I’m currently learning Data Science, Java and Python
+- 👀 I’m interested in AI & LabVantage LIMS
+- 🌱 I’m currently learning Java & LabVantage LIMS
 - 📫 How to reach me sinha100satyaki@gmail.com
 
 <!---
